@@ -1,0 +1,21 @@
+SYNTHETIC VALIDATION CASES
+
+T01 | Normal input | PASS
+Expected: 160 rows retained; no missing values; 3 one-hot columns; no shared IDs
+Observed: 160 rows; 0 missing; 3 encoded columns; 0 shared IDs; valid one-hot rows=True
+
+T02 | Missing or empty input: header-only file | PASS
+Expected: Reject: Input contains no records
+Observed: Input contains no records
+
+T03 | Constraint violation: churn=2 | PASS
+Expected: Reject: churn must be 0 or 1
+Observed: churn must be 0 or 1
+
+T04 | Missing contract cell | PASS
+Expected: Reject: Missing values:
+Observed: Missing values: {'contract': 1}
+
+T05 | Missing input file | PASS
+Expected: Reject: Input file not found
+Observed: Input file not found

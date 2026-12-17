@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 rows retained; no missing values; 3 one-hot columns; no shared IDs,160 rows; 0 missing; 3 encoded columns; 0 shared IDs; valid one-hot rows=True,PASS,validation_log.txt#T01
+T02,Missing or empty input: header-only file,Reject: Input contains no records,Input contains no records,PASS,validation_log.txt#T02
+T03,Constraint violation: churn=2,Reject: churn must be 0 or 1,churn must be 0 or 1,PASS,validation_log.txt#T03
+T04,Missing contract cell,Reject: Missing values:,Missing values: {'contract': 1},PASS,validation_log.txt#T04
+T05,Missing input file,Reject: Input file not found,Input file not found,PASS,validation_log.txt#T05

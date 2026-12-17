@@ -1,0 +1,9 @@
+customer_id,split,record_count
+CUSTOMER-001,train,20
+CUSTOMER-002,test,20
+CUSTOMER-003,train,20
+CUSTOMER-004,train,20
+CUSTOMER-005,train,20
+CUSTOMER-006,test,20
+CUSTOMER-007,train,20
+CUSTOMER-008,train,20

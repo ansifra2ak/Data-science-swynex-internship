@@ -1,0 +1,4 @@
+split,records,customers,churn_0,churn_1
+all,160,8,128,32
+train,120,6,97,23
+test,40,2,31,9
