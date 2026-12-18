@@ -1,0 +1,4 @@
+segment,records,customers,churned,churn_rate_pct
+Early tenure (0–12 months),35,8,12,34.285714285714285
+High tickets (6+),48,8,12,25.0
+Both segments,10,6,5,50.0

@@ -1,0 +1,15 @@
+TASK 04 — MODEL LIMITATIONS AND RETENTION
+Synthetic practice data
+Source: Task-03/output
+Records: 160 | Customers: 8
+
+              model  accuracy  precision  recall  f1  roc_auc  tn  fp  fn  tp
+  Majority baseline     0.775        0.0     0.0 0.0 0.500000  31   0   9   0
+Logistic regression     0.775        0.0     0.0 0.0 0.401434  31   0   9   0
+
+                   segment  records  customers  churned  churn_rate_pct
+Early tenure (0–12 months)       35          8       12       34.285714
+         High tickets (6+)       48          8       12       25.000000
+             Both segments       10          6        5       50.000000
+
+Validation: 6/6 passed

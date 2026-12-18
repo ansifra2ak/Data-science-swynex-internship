@@ -1,0 +1,11 @@
+T01 | Normal input | 160 records; 40 predictions; metrics match | 160 records; 40 predictions; metrics match | PASS | validation_log.txt#T01
+
+T02 | Empty input | Input contains no records | Input contains no records | PASS | validation_log.txt#T02
+
+T03 | Invalid churn | Invalid churn label | Invalid churn label | PASS | validation_log.txt#T03
+
+T04 | Missing file | Input file not found | Input file not found | PASS | validation_log.txt#T04
+
+T05 | Duplicate prediction row | Prediction rows do not match test split | Prediction rows do not match test split | PASS | validation_log.txt#T05
+
+T06 | Mismatched labels | Prediction labels do not match source | Prediction labels do not match source | PASS | validation_log.txt#T06
