@@ -1,0 +1,43 @@
+TASK 02 — EXPLORE CHURN DRIVERS
+Synthetic practice data
+Python 3.14.6 | pandas 3.1.2 | numpy 2.5.5 | matplotlib 3.11.2
+Baseline: Task-01/output/cleaned_customer_history.csv
+Input SHA-256: 656f4e65a8ffc8c245d50069ac07f9920b3cfbf604c8a6bb76814e8c62fd7033
+Rows: 160 | Unique IDs: 8 | Overall churn: 20.00%
+Missing values: 0 | Exact duplicate rows: 0
+
+churn_by_tenure:
+tenure_group  records  churned  not_churned  churn_rate_pct
+        0–12       35       12           23           34.29
+       13–24       33        6           27           18.18
+       25–36       27        3           24           11.11
+       37–48       27        4           23           14.81
+       49–60       38        7           31           18.42
+
+churn_by_ticket_group:
+ticket_group  records  churned  not_churned  churn_rate_pct
+         0–2       60        9           51           15.00
+         3–5       52       11           41           21.15
+          6+       48       12           36           25.00
+
+churn_by_ticket_count:
+ tickets  records  churned  not_churned  churn_rate_pct
+       0       19        3           16           15.79
+       1       24        5           19           20.83
+       2       17        1           16            5.88
+       3       18        3           15           16.67
+       4       15        4           11           26.67
+       5       19        4           15           21.05
+       6       16        6           10           37.50
+       7       15        3           12           20.00
+       8       17        3           14           17.65
+
+churn_by_contract:
+ contract  records  churned  not_churned  churn_rate_pct
+   Annual       54       10           44           18.52
+  Monthly       51       10           41           19.61
+Quarterly       55       12           43           21.82
+
+Validation: 6/6 passed
+Plots: 5
+Outputs: output/

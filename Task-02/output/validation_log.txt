@@ -1,0 +1,29 @@
+T01 — Normal input
+Expected: 160 records; 32 churn-positive; all group totals reconcile
+Observed: 160 records; 32 churn-positive; totals reconcile=True
+Result: PASS
+
+T02 — Empty input
+Expected: Input contains no records
+Observed: Input contains no records
+Result: PASS
+
+T03 — Invalid churn label
+Expected: churn must be 0 or 1
+Observed: churn must be 0 or 1
+Result: PASS
+
+T04 — Negative ticket count
+Expected: tickets must be finite and nonnegative
+Observed: tickets must be finite and nonnegative
+Result: PASS
+
+T05 — Missing contract
+Expected: Missing values:
+Observed: Missing values: {'contract': 1}
+Result: PASS
+
+T06 — Known arithmetic on synthetic example
+Expected: A=50%; B=0%
+Observed: [50.0, 0.0]
+Result: PASS

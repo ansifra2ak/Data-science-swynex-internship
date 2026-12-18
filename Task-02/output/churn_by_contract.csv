@@ -1,0 +1,4 @@
+contract,records,churned,not_churned,churn_rate_pct
+Annual,54,10,44,18.518519
+Monthly,51,10,41,19.607843
+Quarterly,55,12,43,21.818182

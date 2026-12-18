@@ -1,0 +1,4 @@
+ticket_group,records,churned,not_churned,churn_rate_pct
+0–2,60,9,51,15.000000
+3–5,52,11,41,21.153846
+6+,48,12,36,25.000000

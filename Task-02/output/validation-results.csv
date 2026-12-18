@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records; 32 churn-positive; all group totals reconcile,160 records; 32 churn-positive; totals reconcile=True,PASS,validation_log.txt#T01
+T02,Empty input,Input contains no records,Input contains no records,PASS,validation_log.txt#T02
+T03,Invalid churn label,churn must be 0 or 1,churn must be 0 or 1,PASS,validation_log.txt#T03
+T04,Negative ticket count,tickets must be finite and nonnegative,tickets must be finite and nonnegative,PASS,validation_log.txt#T04
+T05,Missing contract,Missing values:,Missing values: {'contract': 1},PASS,validation_log.txt#T05
+T06,Known arithmetic on synthetic example,A=50%; B=0%,"[50.0, 0.0]",PASS,validation_log.txt#T06
