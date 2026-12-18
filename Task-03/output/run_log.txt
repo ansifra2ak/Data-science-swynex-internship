@@ -1,0 +1,11 @@
+TASK 03 — TRAIN AND EVALUATE BASELINE MODELS
+Synthetic practice data
+Python 3.14.6 | sklearn 1.10.0
+Source: Task-02/output/eda_customer_history.csv
+Original SHA-256: 656f4e65a8ffc8c245d50069ac07f9920b3cfbf604c8a6bb76814e8c62fd7033
+Rows: 160 | Train: 120 (6 customers) | Test: 40 (2 customers)
+Shared customer IDs: 0
+              model  accuracy  precision  recall     f1  roc_auc  tn  fp  fn  tp
+  Majority baseline    0.7750     0.0000  0.0000 0.0000   0.5000  31   0   9   0
+Logistic regression    0.7750     0.0000  0.0000 0.0000   0.4014  31   0   9   0
+Validation: 8/8 passed

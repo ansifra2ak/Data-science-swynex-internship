@@ -1,0 +1,19 @@
+Majority baseline
+              precision    recall  f1-score   support
+
+           0       0.78      1.00      0.87        31
+           1       0.00      0.00      0.00         9
+
+    accuracy                           0.78        40
+   macro avg       0.39      0.50      0.44        40
+weighted avg       0.60      0.78      0.68        40
+
+Logistic regression
+              precision    recall  f1-score   support
+
+           0       0.78      1.00      0.87        31
+           1       0.00      0.00      0.00         9
+
+    accuracy                           0.78        40
+   macro avg       0.39      0.50      0.44        40
+weighted avg       0.60      0.78      0.68        40

@@ -6,7 +6,7 @@
 |---|---|---|
 | Task 01 | Prepare Customer History | Completed |
 | Task 02 | Explore Churn Drivers | Completed |
-| Task 03 | Upcoming | Pending |
+| Task 03 | Train and Evaluate Baseline Models | Completed |
 | Task 04 | Upcoming | Pending |
 
 ## Technologies

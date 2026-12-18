@@ -1,0 +1,7 @@
+feature,coefficient
+numeric__tenure_months,-0.3271218869371062
+numeric__monthly_charge,-0.05616058395685203
+numeric__tickets,0.3099280879297577
+contract__contract_Annual,0.04792630789583928
+contract__contract_Monthly,0.18156476886494083
+contract__contract_Quarterly,-0.22962242643815134

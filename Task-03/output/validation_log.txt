@@ -1,0 +1,8 @@
+T01 | Normal input | 160 rows; 120/40 split; two models | 160 rows; 120/40 split; 2 models | PASS | validation_log.txt#T01
+T02 | Empty input | Input contains no records | Input contains no records | PASS | validation_log.txt#T02
+T03 | Invalid churn | churn must be 0 or 1 | churn must be 0 or 1 | PASS | validation_log.txt#T03
+T04 | Missing input | Input file not found | Input file not found | PASS | validation_log.txt#T04
+T05 | Missing contract | Missing values | Missing values | PASS | validation_log.txt#T05
+T06 | Group isolation | 0 shared IDs | 0 shared IDs | PASS | validation_log.txt#T06
+T07 | Training-only scaling | Scaler means equal training means | [30.808333333333334, 493.8333333333333, 3.825] | PASS | validation_log.txt#T07
+T08 | Majority predictions | All predictions equal training majority | [0] | PASS | validation_log.txt#T08
